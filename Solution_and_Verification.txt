@@ -1,0 +1,5 @@
+•	After the update and delete operations, what does a SELECT * FROM students; query show?
+- We no longer use them until where we do number 7.
+
+•	Does your report from Question 7 correctly show the distribution of students?
+- Yes thy are all showing as per requested.
